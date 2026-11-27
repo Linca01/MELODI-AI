@@ -1,0 +1,6 @@
+{
+  "name": "MelodiAI",
+  "description": "Studio AI Music Generator modern bergaya Suno & Udio dengan mode Simple/Custom, pemutar audio waveform interaktif, dan manajemen pustaka lagu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
